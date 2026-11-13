@@ -1,6 +1,6 @@
 cask "chirpgo" do
-  version "1.3.15"
-  sha256 "a94635eb8cb62be6bac3c6a882243536cc871f6f36364ff2a69a454636c9db13"
+  version "1.3.16"
+  sha256 "c37f65fb47c1487f012ea6d03494bf40fa36d520a4f92d729d877f10354eaef3"
 
   url "https://dl.chirpgo.app/ChirpGo-#{version}.dmg"
   name "Chirp Go"
