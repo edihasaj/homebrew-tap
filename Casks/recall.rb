@@ -1,6 +1,6 @@
 cask "recall" do
-  version "2.0.29"
-  sha256 "c4f03349e26f5c4e28f017bd3d287f7ca16fb5e19736097ab8bdcdd10e151d8d"
+  version "2.0.30"
+  sha256 "6cf970aea1dbb8317c667d3a071e5cc67279f9305d20a2dc92f2b8c2d53b3dbe"
 
   url "https://github.com/edihasaj/recall/releases/download/v#{version}/Recall.app.zip"
   name "Recall"
